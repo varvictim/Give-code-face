@@ -14,3 +14,16 @@ https://trotrofarecalculator.lovable.app
 2. The app gave me the exact I coded in python
 3. It placed the different distances and the amount it equates to
 4. All people in the country could use this app and the trotro could have a tablet that can do the calcualtions
+
+# Test table
+
+| Distance | Student Status | Peak time | Final Amount |
+| --- | --- | --- | --- |
+| 0 | no | yes | 0.00 |
+| 8| yes | no | 18.00 |
+| 25| yes | yes | 13.50 |
+| 38 | yes | no | 25.50 |
+| 70 | no | yes | 60.00 |
+| 100 | no | no | 65.00 |
+
+
